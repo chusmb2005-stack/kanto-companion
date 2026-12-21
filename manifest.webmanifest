@@ -1,0 +1,15 @@
+{
+  "name": "Kanto Companion",
+  "short_name": "Kanto",
+  "description": "Guía de bolsillo para Pokémon Rojo Fuego y Verde Hoja",
+  "lang": "es",
+  "start_url": "./#/ruta",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#D6E8EE",
+  "theme_color": "#D6E8EE",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
